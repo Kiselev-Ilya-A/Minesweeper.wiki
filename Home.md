@@ -5,4 +5,5 @@
 [Участники](https://github.com/Kiselev-Ilya-A/Sapper/wiki/Участники)
 
 [Структура работы с репозиториями](https://github.com/Kiselev-Ilya-A/Sapper/wiki/Структура_работы_с_репозиториями)
+
 [Диаграмма классов](https://github.com/Kiselev-Ilya-A/Sapper/wiki/Диаграмма_классов)
