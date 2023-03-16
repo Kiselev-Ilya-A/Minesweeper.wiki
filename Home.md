@@ -3,3 +3,5 @@
 [Описание проекта](https://github.com/Kiselev-Ilya-A/Sapper/wiki/Описание-проекта)
 
 [Участники](https://github.com/Kiselev-Ilya-A/Sapper/wiki/Участники)
+
+[Структура работы с репозиториями]
